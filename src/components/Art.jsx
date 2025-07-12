@@ -10,7 +10,7 @@ const Art = () => {
     const maskTimeline = gsap.timeline({
       scrollTrigger: {
         trigger: "#art",
-        start,
+        start: start,
         end: "bottom center",
         scrub: 1.5,
         pin: true,
@@ -26,7 +26,7 @@ const Art = () => {
         ease: "power1.inOut ",
       })
       .to("#masked-content", { opacity: 1, duration: 1, ease: "power1.inOut" });
-  });
+  }, []);
   return (
     <div id="art">
       <div className="container mx-auto h-full pt-20">
